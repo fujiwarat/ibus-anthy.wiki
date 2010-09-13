@@ -1,6 +1,11 @@
 This was a forked repository from "phuang's ibus-anthy wiki":/phuang/ibus-anthy
-"fujiwarat/ibus-anthy":/fujiwarat/ibus-anthy/tree/master maintains ibus-anthy now.
+"fujiwarat/ibus-anthy":http://github.com/fujiwarat/ibus-anthy/tree/master maintains ibus-anthy now.
 
 Download Tarballs: "http://code.google.com/p/ibus/downloads/list":http://code.google.com/p/ibus/downloads/list
-Bug Report: "github issues":/fujiwarat/ibus-anthy/issues or "Fedora/ibus-anthy BugZilla":https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora
+Bug Report: "github issues":http://github.com/fujiwarat/ibus-anthy/issues or "Fedora/ibus-anthy BugZilla":https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora
 Anthy Home Page: "http://sourceforge.jp/projects/anthy/":http://sourceforge.jp/projects/anthy/
+
+The latest stable ibus-anthy on Fedora
+# yum install ibus-anthy
+The latest beta ibus-anthy on Fedora
+# yum install --enablerepo=rawhide ibus-anthy
