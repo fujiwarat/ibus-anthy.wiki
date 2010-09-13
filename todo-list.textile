@@ -17,3 +17,4 @@
 # prediction GUI
 # learning GUI
 # personal dict issue when many words are saved
+# hex, nengou
