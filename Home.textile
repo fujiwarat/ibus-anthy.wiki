@@ -5,7 +5,8 @@ This was a forked repository from "phuang's ibus-anthy wiki":/phuang/ibus-anthy
 
 Download Tarballs: "http://code.google.com/p/ibus/downloads/list":http://code.google.com/p/ibus/downloads/list
 License: "GPL2":http://github.com/fujiwarat/ibus-anthy/raw/master/COPYING
-Bug Report: "github issues":http://github.com/fujiwarat/ibus-anthy/issues or "Fedora/ibus-anthy BugZilla":https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=ibus-anthy
+Installation: "README":http://github.com/fujiwarat/ibus-anthy/tree/#readme
+Bug Report: "google issues":http://code.google.com/p/ibus/issues/list or "Fedora/ibus-anthy BugZilla":https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=ibus-anthy
 Anthy Home Page: "http://sourceforge.jp/projects/anthy/":http://sourceforge.jp/projects/anthy/
 Question: "github issues":http://github.com/fujiwarat/ibus-anthy/issues or tfujiwar at redhat dot com
 
