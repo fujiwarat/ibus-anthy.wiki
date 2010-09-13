@@ -15,3 +15,7 @@ The latest stable ibus-anthy on Fedora
 @# yum install ibus-anthy@
 The latest development ibus-anthy on Fedora
 @# yum install --enablerepo=rawhide ibus-anthy@
+
+Tips for myself:
+"Wiki format":http://textile.thresholdstate.com/
+"Mail format":http://daringfireball.net/projects/markdown/syntax
