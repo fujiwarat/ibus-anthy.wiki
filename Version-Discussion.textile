@@ -1,0 +1,13 @@
+Thu Apr 22 2010 log
+ Apr 22 14:02:38 &lt;fujiwarat&gt;    phuang: How about bumping ibus version by fedora release or GNOME release?
+ Apr 22 14:03:06 &lt;phuang&gt;       fujiwarat, how to bumping the version?
+ Apr 22 14:03:43 &lt;fujiwarat&gt;    I mean 1.2 -> 1.3 (f13) -> 1.4 (f14) ...
+ Apr 22 14:04:23 &lt;fujiwarat&gt;    It might be an idea to have the release schedule.
+ Apr 22 14:05:54 &lt;phuang&gt;        I am not sure if it is good
+ Apr 22 14:07:00 &lt;phuang&gt;        Currently, I only bump minor version, if ABI is changed. 
+ Apr 22 14:10:28 &lt;fujiwarat&gt;    OK, My understanding is, you mean 1.3 is possible to have a long term.  
+ Apr 22 14:11:28 &lt;fujiwarat&gt;    phuang: Do you mean ibus changed ABI between 1.2 and 1.3 while I didn't think so?  
+ Apr 22 14:13:24 &lt;phuang&gt;        yeah. for c
+ Apr 22 14:16:42 &lt;fujiwarat&gt;    Personally I'd like to sync ibus-anthy version and ibus one. But from your reply, the different versions might be no problem.
+ Apr 22 14:16:57 &lt;phuang&gt;        yeah
+ Apr 22 14:20:04 &lt;fujiwarat&gt;    OK, thx. I'll think which version is better in the next ibus-anthy again.
