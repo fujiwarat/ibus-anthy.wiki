@@ -13,6 +13,7 @@
 '__' is the prefix for internal functions and valuables in class except for class/static method.
 '_' is the prefix for internal functions and valuables out of class and class/static method in class. 
 # shift and space feature from MS-IME
+# shift + alphabet to latin mode, needed?
 # key assignment GUI (Romaji, Kana, Thumb-shift, AZIK, Canna, VJE-Delta)
 # prediction GUI
 # learning GUI
