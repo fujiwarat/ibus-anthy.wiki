@@ -2,4 +2,4 @@ This was a forked repository from "phuang's ibus-anthy wiki":/phuang/ibus-anthy
 "fujiwarat/ibus-anthy":/fujiwarat/ibus-anthy/tree/master maintains ibus-anthy now.
 
 Bug Report: "github issues":/fujiwarat/ibus-anthy/issues or "Fedora/ibus-anthy BugZilla":https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora
-Anthy Home Page: http://sourceforge.jp/projects/anthy/
+Anthy Home Page: "http://sourceforge.jp/projects/anthy/":http://sourceforge.jp/projects/anthy/
