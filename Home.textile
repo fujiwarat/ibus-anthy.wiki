@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+        "phuang's ibus-anthy wiki":/phuang/ibus-anthy
+        for more information.
