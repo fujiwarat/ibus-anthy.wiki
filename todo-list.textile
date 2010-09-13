@@ -19,3 +19,4 @@
 # learning GUI
 # personal dict issue when many words are saved
 # hex, nengou, date
+# shift + '\' in kana mode
