@@ -8,6 +8,7 @@ License: "GPL2":http://github.com/fujiwarat/ibus-anthy/raw/master/COPYING
 Installation: "README":http://github.com/fujiwarat/ibus-anthy/tree/#readme
 Bug Report: "google issues":http://code.google.com/p/ibus/issues/list or "Fedora/ibus-anthy BugZilla":https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=ibus-anthy
 Anthy Home Page: "http://sourceforge.jp/projects/anthy/":http://sourceforge.jp/projects/anthy/
+Kasumi Home Page:"http://kasumi.sourceforge.jp/":http://kasumi.sourceforge.jp/
 Question: "github issues":http://github.com/fujiwarat/ibus-anthy/issues or tfujiwar at redhat dot com
 
 The latest stable ibus-anthy on Fedora
