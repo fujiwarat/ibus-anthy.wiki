@@ -18,5 +18,5 @@
 # prediction GUI
 # learning GUI
 # personal dict issue when many words are saved
-# hex, nengou, date
+# hex, nengou, bank, seiza, date
 # shift + '\' in kana mode
