@@ -9,5 +9,3 @@
 # personal dict issue when many words are saved
 # hex, nengou, bank, seiza, date
 # shift + '\' in kana mode
-# version info from GtkAboutDialog
-# ENV to ENV_IBUS_TEST
