@@ -1,14 +1,3 @@
-# typo in setup.glade
-- Restart ibus when you change the keyboard layout.
-+ Restart ibus when you change the system keyboard layout.
-- Thumb Shift _Left Key:
-+ _Left Thumb Shift Key:
-- _Thumb Shift Right Key:
-+ Right _Thumb Shift Key:
-# Update anthy.png
-# Use preferences-desktop and update setup, kasumi icon label "Setup - Anthy", "Dictionary - Anthy"
-# glade to gtkbuilder (Also will fix a warning message with ibus-setup-anthy)
-# hard-coded prefix to build options
 # function, valuable name rule
 '__' is the prefix for internal functions and valuables in class except for class/static method.
 '_' is the prefix for internal functions and valuables out of class and class/static method in class. 
