@@ -1,13 +1,13 @@
 # function, valuable name rule
 '__' is the prefix for internal functions and valuables in class except for class/static method.
-'_' is the prefix for internal functions and valuables out of class and internal class/static method in class. 
+'_' is the prefix for internal functions and valuables out of class and internal class/static methods and feilds in class. 
 capital function name 'ABC...' is for public class/static method
 e.g.
 <pre>
 public_valuable1 = 1
 _internal_valuable2 = 2
 class Test():
-    __internal_class_field1 = None
+    _internal_class_field1 = None
     def ___init__(self):
         self.__internal_field1 = 0
         Test.__internal_class_field1 = 1
