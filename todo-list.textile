@@ -2,6 +2,23 @@
 '__' is the prefix for internal functions and valuables in class except for class/static method.
 '_' is the prefix for internal functions and valuables out of class and internal class/static method in class. 
 capital function name 'ABC...' is for public class/static method
+e.g.
+<pre>
+public_valuable1 = 1
+_internal_valuable2 = 2
+class Test():
+    __internal_class_field1 = None
+    def ___init__(self):
+        self.__internal_field1 = 0
+        Test.__internal_class_field1 = 1
+        self._internal_class_method1(1)
+    @</code>classmethod
+    def _internal_class_method1(cls, value):
+        cls.__internal_class_field1 = value
+    @</code>classmethod
+    def PUBLIC_CLASS_METHOD1(cls):
+        cls._internal_class_method1(2)
+</pre>
 # shift and space feature from MS-IME
 # shift + alphabet to latin mode, needed?
 # key assignment GUI (Romaji, Kana, Thumb-shift, AZIK, Canna, VJE-Delta)
