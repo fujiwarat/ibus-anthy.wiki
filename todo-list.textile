@@ -22,5 +22,6 @@ class Test():
 # prediction GUI
 # learning GUI
 # personal dict issue when many words are saved
-# hex, nengou, bank, seiza, date
+# hex, nengou, currency, seiza, date
 # shift + '\' in kana mode
+# Shift + space changes Latin to Wide Latin but insert_alternate_space is also kept.
