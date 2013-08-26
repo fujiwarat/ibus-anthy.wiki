@@ -21,8 +21,5 @@ class Test():
 </pre>
 # prediction GUI
 # learning GUI
-# personal dict issue when many words are saved
-# hex, nengou, currency, seiza, date
-# Shift + space changes Latin to Wide Latin but insert_alternate_space is also kept.
-# Return parent values instead of false in latin due to type code points.
+# hex, date
 # Remove a hack in ibus-anthy-setup to convert ascii to latin.
