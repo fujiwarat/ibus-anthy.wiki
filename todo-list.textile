@@ -22,4 +22,3 @@ class Test():
 # prediction GUI
 # learning GUI
 # hex, date
-# Remove a hack in ibus-anthy-setup to convert ascii to latin.
