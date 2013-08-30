@@ -22,4 +22,4 @@ class Test():
 # prediction GUI
 # learning GUI
 # hex, date
-# password on gnome-shell
+# remove ibusproperty symbol except for input mode.
