@@ -21,5 +21,4 @@ class Test():
 </pre>
 # prediction GUI
 # learning GUI
-# hex, date
-# remove ibusproperty symbol except for input mode.
+# date
