@@ -1,6 +1,6 @@
 <h2>*Welcome ibus-anthy*</h2>
 
-The official git repository is https://github.com/ibus/ibus-anthy
+The official git repository is "https://github.com/ibus/ibus-anthy":https://github.com/ibus/ibus-anthy
 "fujiwarat/ibus-anthy":http://github.com/fujiwarat/ibus-anthy/tree/master is the development repository for ibus-anthy.
 
 Download Tarballs: "https://github.com/ibus/ibus-anthy/releases":https://github.com/ibus/ibus-anthy/releases
