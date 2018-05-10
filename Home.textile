@@ -9,7 +9,7 @@ Installation: "README":http://github.com/ibus/ibus-anthy/tree/#readme
 Bug Report: "google issues":https://github.com/ibus/ibus-anthy/issues or "Fedora/ibus-anthy BugZilla":https://bugzilla.redhat.com/enter_bug.cgi?product=Fedora&component=ibus-anthy
 Anthy Home Page: "http://sourceforge.jp/projects/anthy/":http://sourceforge.jp/projects/anthy/
 Kasumi Home Page:"http://kasumi.sourceforge.jp/":http://kasumi.sourceforge.jp/
-Question: "github issues":http://github.com/fujiwarat/ibus-anthy/issues or tfujiwar at redhat dot com
+Question: "github issues":http://github.com/ibus/ibus-anthy/issues or tfujiwar at redhat dot com
 
 The latest stable ibus-anthy on Fedora
 @# dnf install ibus-anthy@
