@@ -19,3 +19,4 @@ The latest development ibus-anthy on Fedora
 Tips for myself:
 "Wiki format":http://textile.thresholdstate.com/
 "Mail format":http://daringfireball.net/projects/markdown/syntax
+"Wiki Git control":https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
